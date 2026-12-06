@@ -16,18 +16,24 @@ flowchart TD
     W -->|"100k or more"| N3[No default]
 ```
 
-## 2. Decision tree (ID3)
+## 2. Decision tree characteristics (ID3)
 
-- ID3 is a supervised learning technique for classification.
-- It builds a set of rules to predict a class.
+- Supervised learning technique for classification.
+- Builds a set of `if-then` rules to predict a given class based on the input attributes values
+- Captures non linear relationships
 
 ### How does it work?
 
-- Each internal node tests an attribute.
-- Each branch gives the rule that an instance must satisfy to follow it.
-- Only instances that satisfy all the rules on the path from the root reach a given node.
-- Repeat recursively until the instances at a node all belong to one class or a stopping condition is reached. The node becomes a leaf. If several classes remain, predict the majority class at that leaf.
+Select attribute -> Split instances -> Check if class can be infered -> Repeat
 
+- Select an attribute by which to split the data reaching a given node by using an appopriate metric (it will be explained)
+- Each internal node tests an attribute ( node -> attribute)
+- Each branch describes the rule by which the instances are splitted (branch -> rule)
+- Only instances that satisfy all the rules on the path from the root reach a given node.
+- Repeat recursively until the instances at a node all belong to one class or a stopping condition is reached. (leaf -> target class)
+  - The node becomes a leaf. If several classes remain, predict the majority class at that leaf. 
+
+## 3. Attribute selection
 ### How do we select the attribute to split on?
 
 The goal is to find the split that best separates the classes.
@@ -83,7 +89,8 @@ Split on the attribute with the largest information gain.
 
 **ID3 split:** Completed practice exam.
 
-## 3. Problems
+## 4. Advantages and disadvantages
+### Disadvantages
 
 - **Overfitting.** A tree can fit the training data too closely by splitting on features that happen to separate the training examples by chance.
 
@@ -93,11 +100,17 @@ Split on the attribute with the largest information gain.
   | High, student ID = 104 | (0, 1) | Fail |
   | High, student ID ≠ 104 | (9, 0) | Pass |
 
-- **High variance.** Small changes in the training data can produce a different tree. Variance measures how much the prediction for the same input varies across training sets.
+- **High variance.** Small changes in the training data can produce a different tree. 
+  - Variance measures how much the prediction for the same input varies across training sets.
 - **Continuous features.** Basic ID3 requires prespecified bins, such as $x<10$, $10\leq x<20$, and $x\geq20$.
 - **Complexity.** Large trees are difficult to understand and interpret.
 
-## 4. Pruning
+### Advantages
+- Less preprocessing (doesn't require encoding the categorical features)
+- Captures non-linear relationships
+- Good interpretability
+
+## 5. Pruning
 
 Pruning reduces the complexity of the tree.
 
@@ -107,24 +120,29 @@ Prevent the tree from growing too large. Possible stopping conditions include th
 
 | Condition | Example |
 |---|---|
-| Minimum information gain | Stop if the best split gains less than 0.01 bits. |
+| Minimum information gain | Stop if the best split gains less than 0.02 bits. |
 | Minimum number of instances in a node | Stop if fewer than 10 instances reach the node. |
-| Maximum depth | Stop at depth 3, 4, or 5, depending on the data. |
+| Maximum depth | Stop at depth  5 |
 
 ### Post-pruning
 
 Grow the tree first, then remove branches that contribute too little.
 
-- **Reduced-error pruning.** Compare a subtree with a single leaf predicting the majority class of the training instances at its root. Prune the subtree if replacing it with the leaf gives the same or fewer errors on a separate validation set.
-- **Cost-complexity pruning.** Remove the subtree whose removal increases training loss the least per leaf eliminated. The objective is $R_\alpha(T)=R(T)+\alpha L(T)$, where $R(T)$ is the tree’s training loss, $L(T)$ is its number of leaves, and $\alpha\geq0$ controls the penalty per leaf.
+- **Reduced-error pruning.** 
+  - Build a full tree
+  - For an internal node replace this node with the majority predicted after the internal node (simpler tree)
+  - If the simpler tree has same or fewer errors, remove the node from the tree
+- **Cost-complexity pruning.** 
+  - Remove the subtree whose removal increases training loss the least per leaf eliminated.
 
-## 5. Types of decision trees
+## 6. Types of decision trees
 
 ### ID3
 
 - Uses information gain.
-- Basic ID3 has no pruning stage or built-in handling of missing values.
-- Continuous features must first be converted to categories.
+- No pruning
+- Cannot handle missing values.
+- Continuous features must first be converted to categories as part of the preprocessing
 
 ### C4.5
 
@@ -162,16 +180,19 @@ Grow the tree first, then remove branches that contribute too little.
 - **Pruning.** Uses cost-complexity pruning.
 - **Structure.** Every split has exactly two children.
 
-## 6. Ensemble methods
+## 7. Ensemble methods
 
 When a single model performs poorly on a classification or regression problem, one option is to combine multiple models.
 
-- **Bagging.** Train multiple models independently on different bootstrap samples of the training data. Each sample is drawn with replacement. Combine predictions by voting for classification or averaging for regression.
-- **Random forest.** Apply bagging to decision trees. At each split, consider a fresh random subset of features.
-- **Boosting.** Train models in sequence. Each new model focuses on errors made by the ensemble so far. Examples include AdaBoost, gradient boosting, and XGBoost.
-- **Stacking.** Use the predictions of different models as inputs to a new model. Train this final model on out-of-fold predictions, so each training row receives predictions from base models trained on other rows.
-
-  **Example.** Decision tree, k-nearest neighbors, and Naive Bayes predict the probability of passing. Logistic regression takes the three probabilities as inputs and predicts pass or fail.
+### **Bagging.** 
+Train multiple models independently on different bootstrap samples of the training data. Each sample is drawn with replacement. Combine predictions by voting for classification or averaging for regression.
+### **Random forest.** 
+Apply bagging to decision trees. At each split, consider a fresh random subset of features.
+### **Boosting.** 
+Train models in sequence. Each new model focuses on errors made by the ensemble so far. Examples include AdaBoost, gradient boosting, and XGBoost.
+### **Stacking.** 
+Use the predictions of different models as inputs to a new model. Train this final model on out-of-fold predictions, so each training row receives predictions from base models trained on other rows.
+-  **Example.** Decision tree, k-nearest neighbors, and Naive Bayes predict the probability of passing. Logistic regression takes the three probabilities as inputs and predicts pass or fail.
 
 ---
 
