@@ -184,26 +184,62 @@ Grow the tree first, then remove branches that contribute too little.
 
 When a single model performs poorly on a classification or regression problem, one option is to combine multiple models.
 
-### **Bagging.** 
-Train multiple models independently on different bootstrap samples of the training data. Each sample is drawn with replacement. Combine predictions by voting for classification or averaging for regression.
-### **Random forest.** 
-Apply bagging to decision trees. At each split, consider a fresh random subset of features.
-### **Boosting.** 
-Train models in sequence. Each new model focuses on errors made by the ensemble so far. Examples include AdaBoost, gradient boosting, and XGBoost.
-### **Stacking.** 
-Use the predictions of different models as inputs to a new model. Train this final model on out-of-fold predictions, so each training row receives predictions from base models trained on other rows.
--  **Example.** Decision tree, k-nearest neighbors, and Naive Bayes predict the probability of passing. Logistic regression takes the three probabilities as inputs and predicts pass or fail.
+### Bagging
 
----
+- **Parallel** training
+- Identical models (eg. decision trees)
+- Each model is trained on a different subset of the dat
+- Voting/averaging
+- Random forest: Multiple trees + Bagging + random feature selection per tree
 
-## Corrections to the original notes
+```mermaid
+flowchart TD
+    D[Training data] --> S1[Bootstrap sample 1]
+    D --> S2[Bootstrap sample 2]
+    D --> S3[Bootstrap sample 3]
+    S1 --> M1[Model 1]
+    S2 --> M2[Model 2]
+    S3 --> M3[Model 3]
+    M1 --> C[Vote or average]
+    M2 --> C
+    M3 --> C
+    C --> P[Prediction]
+```
 
-- **Initial tree.** Made the age, salary, and net-worth boundaries unambiguous. Interpreted the lower-left test as “Previously defaulted?” to distinguish the input from the outcome being predicted.
-- **Nodes and branches.** Instances travel down branches. An internal node tests an attribute, and a leaf gives a prediction. A branch corresponds to an attribute value or test outcome.
-- **Entropy and information gain.** Entropy depends on class proportions. The weights in the entropy after a split are the child-node proportions. Standardized the notation for the two quantities.
-- **Overfitting.** A tree selects splits on features. Replaced “attributing weight to features” with the corresponding tree operation.
-- **Pruning.** Reduced-error pruning compares validation errors. Cost-complexity pruning removes the subtree with the *smallest* increase in training loss per leaf eliminated.
-- **C4.5.** Renamed “split ratio” to “split information” and added the information-gain screen used before comparing gain ratios.
-- **C5.0.** Distinguished the costs of particular prediction errors from boosting’s instance weights. Boosting is optional. When used, it combines the resulting models.
-- **CART and ensembles.** Distinguished classification from regression, specified random feature selection at each split in a random forest, and clarified how to train the final model in stacking.
-- **Language.** Corrected spelling, articles, and subject–verb agreement throughout. Standardized terms including *threshold*, *misclassification*, *winnowing*, *ensemble methods*, *CART*, and *AdaBoost*.
+
+### Boosting
+- Trains models in sequence
+- Each new model focuses on errors made by the ensemble so far
+- Examples: AdaBoost, gradient boosting, and XGBoost.
+
+```mermaid
+flowchart TD
+    M1[Model 1] --> E1[Focus on remaining error]
+    E1 --> M2[Model 2]
+    M2 --> E2[Focus on remaining error]
+    E2 --> M3[Model 3]
+
+    M1 --> C[Weighted sum]
+    M2 --> C
+    M3 --> C
+    C --> P[Final prediction]
+```
+
+### Stacking
+
+- Train different models
+- Use their predictions to train a new model
+
+#### Example
+
+```mermaid
+flowchart TD
+    D[Training data] --> M1[Decision tree]
+    D --> M2[k-NN]
+    D --> M3[Naive Bayes]
+    M1 --> O[Predictions as features]
+    M2 --> O
+    M3 --> O
+    O --> F[Train logistic regression]
+    F --> E[Final model]
+```
