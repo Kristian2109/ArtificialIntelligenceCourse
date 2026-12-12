@@ -1,22 +1,35 @@
 1. Clustering algorithms introduction
+  - Unsupervised learning: no labeling, the model maps every example, but typically not "true" value is available to compare
+    + Clustering
+    + Dimensionality reduction
+  - Local searching method
 2. K-means
   - Basic idea, minimizing the Within Cluster Sum of Squares
-  - Choosing a metric to minize
+  - Choosing a metric to minize (Euclidean distance)
   - Algorithm explanation
     + Select K points randomly to be the initial clusters
     + Compute the nearest cluster to each point and assign the points to the given clusters
     + Compute the means (medians/modes) of the points in a cluster for each one. The means become the new cluster centroids
     + Repeat from step 2 until the points in the cluster stop changing
+  - Variants
+    + Means
+    + Medians
+    + Medoids
 3. K-means optimizations
   - Repat K-means restart: Make several K-means each time selecting new random initial clusters and selecting the clusterings with the smallest WCSS
-  - K-means++
+  - Farthest point initialization
     + Select a random point
-    + Select the point which has maximal distance from the current cluster points (in the beginning from the first point)
+    + Compute the mini
     + Repeat until the k clusters are selected
+  - K-means++
+    + Select a random point, this is the initial cluster
+    + Evaluate for each point the minimum distance to the selected cluster. This is weighted by the total distances of all points.
+    + Select the next centroid based on the probability distribution formed in the prev step
+    + Repeat until K points
 4. Selecting the appropriate number of clusters
   - Elbow method
   - Silhouette score
-5. Soft k-means
+5. Soft k-means (Gaussian mixtuer modeling)
   - Similar to the K-means, but we are using a matrix to give a weight to each point for each cluster. (It is typically a softmax)
   - Recompute the cluster centers by averaging each cluster center to the average of all points weighted by the given cluster probability for a given one.
 6. Hierarchical K-means
