@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="450" viewBox="0 0 760 450" role="img" aria-labelledby="title description">
+<title id="title">Two customer clusters</title>
+<desc id="description">Illustrative scatterplot. Cluster 1 has few orders and high average spending per order, in the upper left. Cluster 2 has many orders and low average spending per order, in the lower right. Each point represents a customer.</desc>
+<rect width="760" height="450" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="14" fill="#374151">
+<line x1="88" y1="372.0" x2="718" y2="372.0" stroke="#e5e7eb"/>
+<text x="76" y="377.0" text-anchor="end">0</text>
+<line x1="88" y1="317.0" x2="718" y2="317.0" stroke="#e5e7eb"/>
+<text x="76" y="322.0" text-anchor="end">50</text>
+<line x1="88" y1="262.0" x2="718" y2="262.0" stroke="#e5e7eb"/>
+<text x="76" y="267.0" text-anchor="end">100</text>
+<line x1="88" y1="207.0" x2="718" y2="207.0" stroke="#e5e7eb"/>
+<text x="76" y="212.0" text-anchor="end">150</text>
+<line x1="88" y1="152.0" x2="718" y2="152.0" stroke="#e5e7eb"/>
+<text x="76" y="157.0" text-anchor="end">200</text>
+<line x1="88" y1="97.0" x2="718" y2="97.0" stroke="#e5e7eb"/>
+<text x="76" y="102.0" text-anchor="end">250</text>
+<line x1="88" y1="42.0" x2="718" y2="42.0" stroke="#e5e7eb"/>
+<text x="76" y="47.0" text-anchor="end">300</text>
+<line x1="88.0" y1="42" x2="88.0" y2="372" stroke="#e5e7eb"/>
+<text x="88.0" y="397" text-anchor="middle">0</text>
+<line x1="193.0" y1="42" x2="193.0" y2="372" stroke="#e5e7eb"/>
+<text x="193.0" y="397" text-anchor="middle">5</text>
+<line x1="298.0" y1="42" x2="298.0" y2="372" stroke="#e5e7eb"/>
+<text x="298.0" y="397" text-anchor="middle">10</text>
+<line x1="403.0" y1="42" x2="403.0" y2="372" stroke="#e5e7eb"/>
+<text x="403.0" y="397" text-anchor="middle">15</text>
+<line x1="508.0" y1="42" x2="508.0" y2="372" stroke="#e5e7eb"/>
+<text x="508.0" y="397" text-anchor="middle">20</text>
+<line x1="613.0" y1="42" x2="613.0" y2="372" stroke="#e5e7eb"/>
+<text x="613.0" y="397" text-anchor="middle">25</text>
+<line x1="718.0" y1="42" x2="718.0" y2="372" stroke="#e5e7eb"/>
+<text x="718.0" y="397" text-anchor="middle">30</text>
+<path d="M 88 42 V 372 H 718" fill="none" stroke="#6b7280" stroke-width="1.5"/>
+<text x="403.0" y="433" text-anchor="middle" font-size="17">Number of orders</text>
+<text transform="translate(25 207) rotate(-90)" text-anchor="middle" font-size="17">Average spending per order</text>
+<circle cx="130.0" cy="146.5" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="151.0" cy="124.5" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="151.0" cy="163.0" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="172.0" cy="102.5" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="172.0" cy="135.5" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="193.0" cy="86.0" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="193.0" cy="113.5" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="193.0" cy="157.5" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="214.0" cy="124.5" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="214.0" cy="146.5" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="235.0" cy="108.0" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="235.0" cy="135.5" r="5.5" fill="#2563eb" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="445.0" cy="311.5" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="466.0" cy="289.5" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="487.0" cy="328.0" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="508.0" cy="300.5" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="508.0" cy="278.5" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="529.0" cy="317.0" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="550.0" cy="295.0" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="550.0" cy="333.5" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="571.0" cy="311.5" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="592.0" cy="284.0" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="592.0" cy="322.5" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<circle cx="613.0" cy="306.0" r="5.5" fill="#d97706" fill-opacity="0.88" stroke="white" stroke-width="1"/>
+<text x="185" y="56" text-anchor="middle" fill="#1d4ed8" font-size="17" font-weight="bold">Cluster 1</text>
+<text x="185" y="77" text-anchor="middle" fill="#4b5563">Few orders, high spending</text>
+<text x="530" y="220" text-anchor="middle" fill="#b45309" font-size="17" font-weight="bold">Cluster 2</text>
+<text x="530" y="241" text-anchor="middle" fill="#4b5563">Many orders, low spending</text>
+</g></svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="460" viewBox="0 0 780 460" role="img" aria-labelledby="title desc">
+<title id="title">Elbow method</title>
+<desc id="desc">Illustrative WCSS values for one through six clusters: 1000, 450, 160, 130, 110, 95. The curve drops sharply until K equals 3, then flattens. K equals 3 is highlighted in orange.</desc>
+<rect width="780" height="460" fill="white"/><g font-family="Arial, sans-serif" fill="#1f2937">
+<text x="410" y="32" font-size="21" font-weight="bold" text-anchor="middle">Elbow method</text>
+<line x1="90" y1="375.0" x2="730" y2="375.0" stroke="#e8edf3"/>
+<text x="78" y="380.0" text-anchor="end" font-size="14">0</text>
+<line x1="90" y1="313.0" x2="730" y2="313.0" stroke="#e8edf3"/>
+<text x="78" y="318.0" text-anchor="end" font-size="14">200</text>
+<line x1="90" y1="251.0" x2="730" y2="251.0" stroke="#e8edf3"/>
+<text x="78" y="256.0" text-anchor="end" font-size="14">400</text>
+<line x1="90" y1="189.0" x2="730" y2="189.0" stroke="#e8edf3"/>
+<text x="78" y="194.0" text-anchor="end" font-size="14">600</text>
+<line x1="90" y1="127.0" x2="730" y2="127.0" stroke="#e8edf3"/>
+<text x="78" y="132.0" text-anchor="end" font-size="14">800</text>
+<line x1="90" y1="65.0" x2="730" y2="65.0" stroke="#e8edf3"/>
+<text x="78" y="70.0" text-anchor="end" font-size="14">1000</text>
+<line x1="90.0" y1="65" x2="90.0" y2="375" stroke="#e8edf3"/>
+<text x="90.0" y="400" text-anchor="middle" font-size="14">1</text>
+<line x1="218.0" y1="65" x2="218.0" y2="375" stroke="#e8edf3"/>
+<text x="218.0" y="400" text-anchor="middle" font-size="14">2</text>
+<line x1="346.0" y1="65" x2="346.0" y2="375" stroke="#e8edf3"/>
+<text x="346.0" y="400" text-anchor="middle" font-size="14">3</text>
+<line x1="474.0" y1="65" x2="474.0" y2="375" stroke="#e8edf3"/>
+<text x="474.0" y="400" text-anchor="middle" font-size="14">4</text>
+<line x1="602.0" y1="65" x2="602.0" y2="375" stroke="#e8edf3"/>
+<text x="602.0" y="400" text-anchor="middle" font-size="14">5</text>
+<line x1="730.0" y1="65" x2="730.0" y2="375" stroke="#e8edf3"/>
+<text x="730.0" y="400" text-anchor="middle" font-size="14">6</text>
+<path d="M 90 65 V 375 H 730" fill="none" stroke="#94a3b8"/>
+<text x="410.0" y="433" text-anchor="middle" font-size="17">Number of clusters (K)</text>
+<text transform="translate(27 220.0) rotate(-90)" text-anchor="middle" font-size="17">WCSS</text>
+<polyline points="90.0,65.0 218.0,235.5 346.0,325.4 474.0,334.7 602.0,340.9 730.0,345.6" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<line x1="346.0" y1="325.4" x2="346.0" y2="375" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="90.0" cy="65.0" r="5" fill="#2563eb" stroke="white" stroke-width="1.5"/>
+<circle cx="218.0" cy="235.5" r="5" fill="#2563eb" stroke="white" stroke-width="1.5"/>
+<circle cx="346.0" cy="325.4" r="7" fill="#d97706" stroke="white" stroke-width="1.5"/>
+<circle cx="474.0" cy="334.7" r="5" fill="#2563eb" stroke="white" stroke-width="1.5"/>
+<circle cx="602.0" cy="340.9" r="5" fill="#2563eb" stroke="white" stroke-width="1.5"/>
+<circle cx="730.0" cy="345.55" r="5" fill="#2563eb" stroke="white" stroke-width="1.5"/>
+<text x="369.0" y="298.4" fill="#b45309" font-size="17" font-weight="bold">Elbow: K = 3</text>
+</g></svg>
